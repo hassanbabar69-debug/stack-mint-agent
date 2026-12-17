@@ -1,0 +1,30 @@
+{
+  "name": "stackmint-agent",
+  "version": "1.0.0",
+  "description": "Local scanning agent for StackMint",
+  "main": "dist/index.js",
+  "bin": { "stackmint-agent": "dist/index.js" },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "ts-node-dev": "^2.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "axios": "^1.21.1",
+    "chrome-launcher": "^1.2.3",
+    "lighthouse": "^13.6.0",
+    "puppeteer": "^25.17.0",
+    "socket.io-client": "^4.8.4"
+  }
+}
